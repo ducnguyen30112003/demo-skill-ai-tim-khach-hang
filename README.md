@@ -6,6 +6,8 @@ Video 1 phút quay lại một lần chạy thử của một **skill AI trong C
 
 Video không có tiếng, có phụ đề tiếng Việt giải thích từng bước. Các đoạn chờ được tua nhanh.
 
+> **Ghi chú:** đây là skill do chính tôi xây dựng trong thời gian làm việc tại công ty cũ. Vì thuộc nội dung nội bộ của công ty nên tôi chỉ mô tả khái quát và không công bố chi tiết cách vận hành, mã nguồn hay dữ liệu.
+
 ## Tóm tắt
 
 - Đầu vào: một lệnh và giải pháp cần bán.
